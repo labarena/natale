@@ -1648,6 +1648,7 @@ async function cambiaPassword() {
  * così non si perdono modifiche fatte nel frattempo da un altro dispositivo.
  */
 async function salvaCanto(id, testo, messaggio) {
+  if (window.NATALE) return salvaCantoNatale(id, testo, messaggio);
   if (!(await sbloccaModifiche())) return false;
   avviso("Salvataggio…");
   try {
@@ -1665,6 +1666,57 @@ async function salvaCanto(id, testo, messaggio) {
     });
     impostaCanti(elenco);
     avviso("Salvato ✓ (sugli altri dispositivi arriva entro un paio di minuti)");
+    return true;
+  } catch (e) {
+    avviso(`Non salvato: ${e.message}`);
+    return false;
+  }
+}
+
+/**
+ * Libretto di Natale: i canti stanno in chiaro in canti.js (che l'app legge) e in canti/NN-nome.cho
+ * (comodi da modificare sul PC). Il salvataggio aggiorna tutti e due su GitHub.
+ */
+async function salvaCantoNatale(id, testo, messaggio) {
+  if (!(await sbloccaModifiche())) return false;
+  avviso("Salvataggio…");
+  try {
+    const attuale = await leggiDaGitHub("canti.js");
+    const js = decodifica(attuale.byte);
+    const elenco = JSON.parse(js.slice(js.indexOf("["), js.lastIndexOf("]") + 1));
+    const i = elenco.findIndex(c => c.file === id);
+    let cho = null;
+    if (testo === null) {
+      if (i >= 0) { cho = elenco[i].cho; elenco.splice(i, 1); }
+    } else if (i >= 0) {
+      elenco[i].testo = testo;
+      cho = elenco[i].cho;
+    } else {
+      const ultimo = Math.max(0, ...elenco.map(c => parseInt((/(\d+)-[^/]*$/.exec(c.cho || "") || [])[1] || "0", 10)));
+      cho = `canti/${String(ultimo + 1).padStart(2, "0")}-${id}.cho`;
+      elenco.push({ file: id, cho, testo });
+    }
+    const nuovo = "// Canti di Natale: generato da strumenti/genera-canti.py a partire da canti/*.cho, " +
+      "oppure dall'app (✎ Modifica). Non modificare a mano.\nwindow.CANTI = " + JSON.stringify(elenco, null, 1) + ";\n";
+    await github("contents/canti.js", {
+      method: "PUT",
+      body: JSON.stringify({ message: messaggio, content: aBase64(codifica(nuovo)), sha: attuale.sha }),
+    });
+    if (cho) {
+      const percorso = "contents/" + cho.split("/").map(encodeURIComponent).join("/");
+      let sha = null;
+      try { sha = (await github(percorso)).sha; } catch (e) { if (!/404/.test(e.message)) throw e; }
+      if (testo === null) {
+        if (sha) await github(percorso, { method: "DELETE", body: JSON.stringify({ message: messaggio, sha }) });
+      } else {
+        await github(percorso, {
+          method: "PUT",
+          body: JSON.stringify({ message: messaggio, content: aBase64(codifica(testo)), ...(sha ? { sha } : {}) }),
+        });
+      }
+    }
+    impostaCanti(elenco);
+    avviso("Salvato ✓ (sugli altri telefoni arriva entro un paio di minuti)");
     return true;
   } catch (e) {
     avviso(`Non salvato: ${e.message}`);
@@ -2529,6 +2581,8 @@ async function avvia() {
   if (window.CANTI) {
     impostaCanti(window.CANTI);   // versione locale: canti in chiaro da canti.js
     if (window.NATALE && "serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js");
+    // libretto di Natale: testi in chiaro, ma ✎ Modifica e + Canto salvano su GitHub con la password
+    if (window.NATALE && location.protocol === "https:") { sito.meta = { repo: "labarena/natale" }; document.body.classList.add("online"); }
     await caricaScalette();
   } else {
     sito.attivo = true;
