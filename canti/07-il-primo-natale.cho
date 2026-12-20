@@ -1,0 +1,42 @@
+{title: Il Primo Natale}
+{subtitle: The First Nowell}
+{artist: Tradizionale inglese}
+{key: Re}
+{tempo: 3/4}
+{spartito: 22}
+{tags: Italiano, Inglese, Tradizionale, Dolce}
+
+{start_of_melodia}
+note: [Re]fa#8 mi8 | re4. mi8 fa#8 sol8 | la2 si8 do#8 | [Sol]re4 [La]do#4 si4 | [Re]la2. |
+testo: Un an-ge-lo~ap-par-ve~a dei pa-stor,
+{end_of_melodia}
+
+{start_of_verse}
+Un [Re]angelo ap[La]parve a dei pa[Re]stor,
+e la [Sol]gran luce [Re]li il[La]lumi[Re]nò;
+di [Re]greggi la [La]guardia face[Re]van allor
+in [Sol]quella [Re]notte [La]piena d'[Re]or.
+{end_of_verse}
+
+{start_of_chorus}
+No[Re]el, No[La]el, No[Re]el, No[Sol]el!
+[Re]È nato il [La]Re d'Isra[Re]el!
+{end_of_chorus}
+
+{start_of_verse}
+Guar[Re]darono in alto nel [La]cielo lon[Re]tan,
+vi[Sol]dero splen[Re]dere un [La]astro so[Re]vran;
+la [Re]stella dif[La]fonde la [Re]luce del ciel,
+nel [Sol]mondo è [Re]nato l'Em[La]manu[Re]ele.
+{end_of_verse}
+{chorus}
+
+{comment: In inglese}
+{start_of_verse}
+The [Re]first Nowell the [La]angel did [Re]say
+was to [Sol]certain poor [Re]shepherds in [La]fields as they [Re]lay;
+in [Re]fields where they [La]lay keeping [Re]their sheep,
+on a [Sol]cold winter's [Re]night that [La]was so [Re]deep.
+No[Re]well, No[La]well, No[Re]well, No[Sol]well,
+[Re]born is the [La]King of Isra[Re]el.
+{end_of_verse}

@@ -1,0 +1,49 @@
+{title: Astro del Ciel}
+{subtitle: Silent Night}
+{artist: Gruber - Mohr}
+{key: La}
+{tempo: 6/8}
+{spartito: 19}
+{tags: Italiano, Inglese, Tradizionale, Dolce}
+
+{start_of_melodia}
+note: [La]mi8. fa#16 mi8 do#4. | mi8. fa#16 mi8 do#4. | [Mi]si'4 si8 sol#4 sol#8 | [La]la4 la8 [La7]mi4. |
+testo: A-stro del ciel, Par-gol di-vin, mi-te~A-gnel-lo Re-den-tor!
+{end_of_melodia}
+
+{start_of_verse}
+[La]Astro del Ciel, Pargol divin,
+[Mi]mite Agnello [La]Redentor! [La7]
+[Re]Tu che i Vati da [La]lungi sognar,
+[Re]Tu che angeliche [La]voci annunziar,
+[Mi]luce dona alle [La]genti,
+[Mi]pace infondi nei [La]cuor! (2 v.)
+{end_of_verse}
+
+{start_of_verse}
+[La]Astro del Ciel, Pargol divin,
+[Mi]mite Agnello [La]Redentor! [La7]
+[Re]Tu di stirpe re[La]gale decor,
+[Re]Tu virgineo, [La]mistico fior,
+[Mi]luce dona alle [La]genti,
+[Mi]pace infondi nei [La]cuor! (2 v.)
+{end_of_verse}
+
+{start_of_verse}
+[La]Astro del Ciel, Pargol divin,
+[Mi]mite Agnello [La]Redentor! [La7]
+[Re]Tu disceso a scon[La]tare l'error,
+[Re]Tu sol nato a par[La]lare d'amor,
+[Mi]luce dona alle [La]genti,
+[Mi]pace infondi nei [La]cuor! (2 v.)
+{end_of_verse}
+
+{comment: In inglese}
+{start_of_verse}
+[La]Silent night, holy night,
+[Mi]all is calm, [La]all is bright [La7]
+[Re]round yon Virgin [La]Mother and Child,
+[Re]Holy Infant so [La]tender and mild,
+[Mi]sleep in heavenly [La]peace,
+[Mi]sleep in heavenly [La]peace.
+{end_of_verse}

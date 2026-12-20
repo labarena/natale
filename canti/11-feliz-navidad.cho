@@ -1,0 +1,26 @@
+{title: Feliz Navidad}
+{artist: José Feliciano}
+{key: Sol}
+{tempo: 4/4}
+{ritmo: 120}
+{spartito: 17}
+{tags: Spagnolo, Inglese, Moderno, Festoso}
+
+{intro: La-7 Re7 Sol Do}
+
+{start_of_chorus}
+[Sol]Feliz Navi[La-7]dad,
+[Re7]Feliz Navi[Sol]dad,
+Feliz Navi[La-]dad,
+pros[Sol/Re]pero año y [Re7]felici[Sol]dad. (2 v.)
+{end_of_chorus}
+
+{start_of_verse}
+I wanna wish you a Merry [Do]Christmas,
+I wanna wish you a Merry [Re]Christmas,
+I wanna wish you a Merry [Si-]Christ[Mi-]mas,
+from the [Do]bottom of [Re]my [Sol]heart. (2 v.)
+{end_of_verse}
+
+{comment: Ripete dall'inizio}
+{chorus}

@@ -1,0 +1,16 @@
+{
+  "name": "Canti di Natale",
+  "short_name": "Natale",
+  "description": "Il libretto per cantare insieme: testi, accordi, melodia e spartiti",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f3",
+  "theme_color": "#a8261c",
+  "lang": "it",
+  "icons": [
+    {"src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icone/icona-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

@@ -1,0 +1,47 @@
+{title: Venite Fedeli}
+{subtitle: Adeste Fideles}
+{artist: J. F. Wade}
+{key: Fa}
+{tempo: 4/4}
+{spartito: 14}
+{tags: Italiano, Inglese, Tradizionale, Festoso}
+
+{start_of_melodia}
+note: [Fa]fa4 | fa2 [Do]do4 [Fa]fa4 | [Do]sol2 do,2 | [Fa]la'4 [Do]sol4 [Fa]la4 [Sib]sib4 | [Fa]la2 [Do]sol4 fa4 |
+testo: Ve-ni-te, fe-de-li, l'an-ge-lo ci~in-vi-ta,
+{end_of_melodia}
+
+{start_of_verse}
+[Fa]Venite, fe[Do]deli, [Fa]l'angelo [Sib]ci in[Fa]vi[Do]ta,
+[Re-]venite, ve[Do]nite [Sol7]a Be[Do]tlemme.
+[Fa]Nasce per [Sol-]noi Cristo [Fa]Salva[Do7]to[Fa]re.
+{end_of_verse}
+
+{start_of_chorus}
+[Fa]Venite, adoriamo,
+[Fa]venite, ado[Do]riamo,
+[Fa]venite, ado[Sib]ria[Fa]mo il Si[Do7]gnore Ge[Fa]sù!
+{end_of_chorus}
+
+{start_of_verse}
+[Fa]La luce del [Do]mondo [Fa]brilla in [Sib]una [Fa]grot[Do]ta:
+[Re-]la fede ci [Do]guida [Sol7]a Be[Do]tlemme.
+[Fa]Nasce per [Sol-]noi Cristo [Fa]Salva[Do7]to[Fa]re.
+{end_of_verse}
+{chorus}
+
+{start_of_verse}
+[Fa]La notte ri[Do]splende, [Fa]tutto il [Sib]mondo at[Fa]ten[Do]de:
+[Re-]seguite i pa[Do]stori [Sol7]a Be[Do]tlemme.
+[Fa]Nasce per [Sol-]noi Cristo [Fa]Salva[Do7]to[Fa]re.
+{end_of_verse}
+{chorus}
+
+{comment: In inglese}
+{start_of_verse}
+O [Fa]come, all ye [Do]faithful, [Fa]joyful and [Sib]tri[Fa]um[Do]phant,
+O [Re-]come ye, O [Do]come ye [Sol7]to Beth[Do]lehem;
+[Fa]come and be[Sol-]hold Him, [Fa]born the [Do7]King of [Fa]angels:
+[Fa]O come, let us adore Him, [Fa]O come, let us a[Do]dore Him,
+[Fa]O come, let us a[Sib]dore [Fa]Him, [Do7]Christ the [Fa]Lord!
+{end_of_verse}

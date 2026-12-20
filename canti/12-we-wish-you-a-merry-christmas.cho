@@ -1,0 +1,29 @@
+{title: We Wish You a Merry Christmas}
+{artist: Tradizionale inglese}
+{key: Sol}
+{tempo: 3/4}
+{ritmo: 110}
+{spartito: 10}
+{tags: Inglese, Tradizionale, Festoso}
+
+{start_of_melodia}
+note: [Sol]re4 | sol4 sol8 la8 sol8 fa#8 | [Do]mi4 mi4 mi4 | [La]la4 la8 si8 la8 sol8 | [Re]fa#4 re4 re4 | [Si]si'4 si8 do8 si8 la8 | [Mi-]sol4 mi4 re8 re8 | [Do]mi4 [Re]la4 fa#4 | [Sol]sol2 |
+testo: We wish you a Mer-ry Christ-mas, we wish you a Mer-ry Christ-mas, we wish you a Mer-ry Christ-mas and a Hap-py New Year!
+{end_of_melodia}
+
+{start_of_chorus}
+We [Sol]wish you a Merry [Do]Christmas,
+we [La]wish you a Merry [Re]Christmas,
+we [Si]wish you a Merry [Mi-]Christmas
+and a [Do]Happy [Re]New [Sol]Year!
+{end_of_chorus}
+
+{start_of_verse}
+Good [Sol]tidings we [Re]bring
+to [La7]you and your [Re]kin;
+good [Sol]tidings for [Mi-]Christmas
+and a [Do]Happy [Re]New [Sol]Year!
+{end_of_verse}
+
+{comment: Ripete}
+{chorus}

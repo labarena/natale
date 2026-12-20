@@ -1,912 +1,242 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Canti di Natale 🎄</title>
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Poppins:wght@300;400;600&display=swap"
-        rel="stylesheet">
-    <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#1b5e20">
-    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/3504/3504787.png">
-
-    <style>
-        /* --- STILI GENERALI --- */
-        :root {
-            --red: #b71c1c;
-            --green: #1b5e20;
-            --gold: #ffd700;
-            --cream: #fff8e1;
-            --text: #37474f;
-            --white: #ffffff;
-            --card-bg: #ffffff;
-            --shadow: rgba(0, 0, 0, 0.3);
-        }
-
-        [data-theme="dark"] {
-            --red: #ff8a80;
-            /* Lighter red for dark mode */
-            --green: #81c784;
-            /* Lighter green for dark mode */
-            --gold: #ffd54f;
-            --cream: #121212;
-            /* Dark Background */
-            --text: #e0e0e0;
-            --white: #1e1e1e;
-            /* Card Background */
-            --card-bg: #1e1e1e;
-            --shadow: rgba(0, 0, 0, 0.7);
-        }
-
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: var(--red);
-            color: var(--text);
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-            overflow-x: hidden;
-            transition: background-color 0.3s, color 0.3s;
-        }
-
-        /* Effetto Neve Sfondo */
-        .snow-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: 1;
-        }
-
-        .snowflake {
-            position: absolute;
-            width: 10px;
-            height: 10px;
-            background: white;
-            border-radius: 50%;
-            opacity: 0.8;
-            animation: fall linear infinite;
-        }
-
-        @keyframes fall {
-            to {
-                transform: translateY(100vh);
-            }
-        }
-
-        /* --- CONTENITORE PRINCIPALE --- */
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background-color: var(--cream);
-            min-height: 100vh;
-            position: relative;
-            z-index: 2;
-            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
-        }
-
-        /* --- HEADER --- */
-        header {
-            background-color: var(--green);
-            color: var(--white);
-            text-align: center;
-            padding: 40px 20px;
-            border-bottom: 5px solid var(--gold);
-            position: relative;
-            overflow: hidden;
-        }
-
-        h1 {
-            font-family: 'Mountains of Christmas', cursive;
-            font-size: 3.5rem;
-            margin: 0;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-        }
-
-        .subtitle {
-            font-size: 1.2rem;
-            opacity: 0.9;
-        }
-
-        /* --- INDICE --- */
-        .index-section {
-            padding: 30px 20px;
-            background-color: var(--white);
-            border-bottom: 2px dashed var(--red);
-        }
-
-        h2 {
-            font-family: 'Mountains of Christmas', cursive;
-            color: var(--red);
-            text-align: center;
-            font-size: 2.5rem;
-            margin-top: 0;
-        }
-
-        .song-list {
-            list-style: none;
-            padding: 0;
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 15px;
-        }
-
-        .song-list li {
-            margin: 0;
-        }
-
-        .song-link {
-            display: block;
-            padding: 15px;
-            background-color: var(--cream);
-            border: 1px solid #ddd;
-            border-radius: 10px;
-            text-decoration: none;
-            color: var(--text);
-            font-weight: 600;
-            transition: all 0.3s ease;
-            display: flex;
-            align-items: center;
-        }
-
-        .song-link:hover {
-            background-color: var(--red);
-            color: var(--white);
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-        }
-
-        .song-number {
-            background-color: var(--gold);
-            color: var(--red);
-            width: 30px;
-            height: 30px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-right: 15px;
-            font-weight: bold;
-            flex-shrink: 0;
-        }
-
-        /* --- CANZONI --- */
-        .lyrics-section {
-            padding: 20px;
-        }
-
-        .song-card {
-            background-color: var(--white);
-            border-radius: 15px;
-            padding: 30px;
-            margin-bottom: 40px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            scroll-margin-top: 20px;
-            border-top: 4px solid var(--green);
-        }
-
-        .song-title {
-            font-family: 'Mountains of Christmas', cursive;
-            color: var(--green);
-            font-size: 2.2rem;
-            margin-top: 0;
-            margin-bottom: 5px;
-            text-align: center;
-        }
-
-        .song-author {
-            text-align: center;
-            color: #666;
-            font-style: italic;
-            margin-bottom: 25px;
-            font-size: 0.9rem;
-        }
-
-        .lyrics {
-            white-space: pre-line;
-            /* Collapses indentation but keeps newlines */
-            text-align: left;
-            font-size: 1.1rem;
-            line-height: 1.8;
-        }
-
-        .chorus {
-            font-weight: 600;
-            color: var(--red);
-        }
-
-        /* --- PULSANTE TORNA SU (nella card) --- */
-        .card-footer {
-            text-align: center;
-            margin-top: 20px;
-            padding-top: 15px;
-            border-top: 1px dashed #eee;
-        }
-
-        .back-to-index-btn {
-            display: inline-block;
-            padding: 8px 20px;
-            background-color: var(--green);
-            color: var(--white);
-            border-radius: 20px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: all 0.3s ease;
-        }
-
-        .back-to-index-btn:hover {
-            background-color: var(--red);
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        .view-score-btn {
-            display: inline-block;
-            padding: 8px 20px;
-            background-color: var(--white);
-            color: var(--red);
-            border: 2px solid var(--red);
-            border-radius: 20px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: all 0.3s ease;
-            margin-right: 10px;
-            /* Space between buttons */
-        }
-
-        .view-score-btn:hover {
-            background-color: var(--red);
-            color: var(--white);
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        /* --- MENU FLOTTANTE --- */
-        .fab {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            background-color: var(--gold);
-            color: var(--red);
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 24px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-            text-decoration: none;
-            z-index: 100;
-            transition: transform 0.3s;
-        }
-
-        .fab:hover {
-            transform: scale(1.1);
-        }
-
-        /* --- FOOTER --- */
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: var(--red);
-            color: var(--white);
-            font-size: 0.9rem;
-        }
-
-        @media (max-width: 600px) {
-            h1 {
-                font-size: 2.5rem;
-            }
-
-            .song-link {
-                padding: 10px;
-                font-size: 0.9rem;
-            }
-
-            .lyrics {
-                font-size: 1rem;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canti di Natale</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#a8261c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone/icona-192.png">
+<script>window.NATALE = true;</script>
+<link rel="apple-touch-icon" href="icone/apple-touch-icon.png">
+<link rel="stylesheet" href="stile.css">
 </head>
-
 <body>
-
-    <!-- Effetto Neve -->
-    <div class="snow-container" id="snow-container"></div>
-
-    <div class="container">
-        <header>
-            <button id="theme-toggle" aria-label="Attiva modalità notte"
-                style="position: absolute; top: 20px; right: 20px; background: none; border: none; font-size: 1.5rem; cursor: pointer;">🌙</button>
-            <h1>Canti di Natale</h1>
-            <div class="subtitle">Il libretto per cantare insieme</div>
-        </header>
-
-        <!-- Indice -->
-        <div class="index-section" id="top">
-            <h2>Indice</h2>
-            <ul class="song-list">
-                <li><a href="#song1" class="song-link"><span class="song-number">1</span>Tu scendi dalle stelle</a></li>
-                <li><a href="#song2" class="song-link"><span class="song-number">2</span>Astro del Ciel</a></li>
-                <li><a href="#song3" class="song-link"><span class="song-number">3</span>Venite Fedeli</a></li>
-                <li><a href="#song4" class="song-link"><span class="song-number">4</span>Gli Angeli delle Campagne</a>
-                </li>
-                <li><a href="#song5" class="song-link"><span class="song-number">5</span>Bianco Natale</a></li>
-                <li><a href="#song6" class="song-link"><span class="song-number">6</span>Gioia al Mondo</a></li>
-                <li><a href="#song7" class="song-link"><span class="song-number">7</span>Il Primo Natale</a></li>
-                <li><a href="#song8" class="song-link"><span class="song-number">8</span>Chi è questo Bimbo?</a></li>
-                <li><a href="#song9" class="song-link"><span class="song-number">9</span>Din Don Dan</a></li>
-                <li><a href="#song10" class="song-link"><span class="song-number">10</span>Metti un lume alla
-                        finestra</a></li>
-                <li><a href="#song11" class="song-link"><span class="song-number">11</span>Feliz Navidad</a></li>
-                <li><a href="#song12" class="song-link"><span class="song-number">12</span>We Wish You a Merry
-                        Christmas</a></li>
-                <li><a href="#song13" class="song-link"><span class="song-number">13</span>Ninna Nanna (Medjugorje)</a>
-                </li>
-                <li><a href="#song14" class="song-link"><span class="song-number">14</span>Oh Happy Day</a></li>
-                <li><a href="#song15" class="song-link"><span class="song-number">15</span>Blue Christmas</a></li>
-                <li><a href="#song16" class="song-link"><span class="song-number">16</span>Se fossi stato in Betlem</a>
-                </li>
-            </ul>
-        </div>
-
-        <!-- Canzoni -->
-        <div class="lyrics-section">
-
-            <!-- 1. TU SCENDI DALLE STELLE -->
-            <div class="song-card" id="song1">
-                <h3 class="song-title">Tu scendi dalle stelle</h3>
-                <div class="song-author">S. Alfonso Maria de' Liguori</div>
-                <div class="lyrics">
-                    Tu scendi dalle stelle, O Re del Cielo,
-                    e vieni in una grotta al freddo e al gelo. (2 v.)
-
-                    <span class="chorus">O Bambino mio Divino,
-                        io ti vedo qui a tremar;
-                        O Dio beato!
-                        Ah, quanto ti costò l'avermi amato! (2 v.)</span>
-
-                    A te che sei del mondo il Creatore,
-                    mancano panni e fuoco, O mio Signore. (2 v.)
-
-                    <span class="chorus">Caro eletto pargoletto,
-                        quanto questa povertà più m'innamora,
-                        giacché ti fece amor povero ancora. (2 v.)</span>
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=4" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 2. ASTRO DEL CIEL -->
-            <div class="song-card" id="song2">
-                <h3 class="song-title">Astro del Ciel</h3>
-                <div class="song-author">Gruber - Mohr</div>
-                <div class="lyrics">
-                    Astro del Ciel, Pargol divin,
-                    mite Agnello Redentor!
-                    Tu che i Vati da lungi sognar,
-                    Tu che angeliche voci annunziar,
-                    <span class="chorus">Luce dona alle genti,
-                        pace infondi nei cuor! (2 v.)</span>
-
-                    Astro del Ciel, Pargol divin,
-                    mite Agnello Redentor!
-                    Tu di stirpe regale decor,
-                    Tu virgineo, mistico fior,
-                    <span class="chorus">Luce dona alle genti,
-                        pace infondi nei cuor! (2 v.)</span>
-
-                    Astro del Ciel, Pargol divin,
-                    mite Agnello Redentor!
-                    Tu disceso a scontare l'error,
-                    Tu sol nato a parlare d'amor,
-                    <span class="chorus">Luce dona alle genti,
-                        pace infondi nei cuor! (2 v.)</span>
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=19" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 3. VENITE FEDELI -->
-            <div class="song-card" id="song3">
-                <h3 class="song-title">Venite Fedeli</h3>
-                <div class="song-author">Adeste Fideles</div>
-                <div class="lyrics">
-                    Venite, fedeli, l'angelo ci invita,
-                    venite, venite a Betlemme.
-                    Nasce per noi Cristo Salvatore.
-
-                    <span class="chorus">Venite, adoriamo,
-                        venite, adoriamo,
-                        venite, adoriamo il Signore Gesù!</span>
-
-                    La luce del mondo brilla in una grotta:
-                    la fede ci guida a Betlemme.
-                    Nasce per noi Cristo Salvatore.
-
-                    <span class="chorus">Venite, adoriamo...</span>
-
-                    La notte risplende, tutto il mondo attende:
-                    seguite i pastori a Betlemme.
-                    Nasce per noi Cristo Salvatore.
-
-                    <span class="chorus">Venite, adoriamo...</span>
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=14" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 4. GLI ANGELI DELLE CAMPAGNE -->
-            <div class="song-card" id="song4">
-                <h3 class="song-title">Gli Angeli delle Campagne</h3>
-                <div class="song-author">Tradizionale Francese</div>
-                <div class="lyrics">
-                    Gli angeli nelle campagne
-                    cantan l'inno del Signor,
-                    e l'eco delle montagne
-                    ripete il loro canto d'or.
-
-                    <span class="chorus">Glo----------ria, in excelsis De-o!
-                        Glo----------ria, in excelsis De-o!</span>
-
-                    O pastori che cantate
-                    il liete annuncio di Natal?
-                    Quale festa celebrate?
-                    Qual è il Mistero trionfal?
-
-                    <span class="chorus">Glo----------ria...</span>
-
-                    È nato il Signore degli angeli,
-                    il Re della terra e del ciel.
-                    L'Eterno si è fatto bambino,
-                    in questa notte di Natal.
-
-                    <span class="chorus">Glo----------ria...</span>
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=16" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 5. BIANCO NATALE -->
-            <div class="song-card" id="song5">
-                <h3 class="song-title">Bianco Natale</h3>
-                <div class="song-author">White Christmas</div>
-                <div class="lyrics">
-                    Col bianco tuo candor, neve,
-                    sai dar la gioia ad ogni cuor.
-                    È Natale ancora, la grande festa
-                    che sa tutti conquistar.
-
-                    Un canto vien dal ciel, lento,
-                    e con la neve dona a noi
-                    un Natale pieno d'amor,
-                    un Natale di felicità.
-
-                    Quel lieve tuo candor, neve,
-                    discende lieto nel mio cuor.
-                    Nella notte santa, il cuore esulta
-                    d'amor, è Natale ancor.
-
-                    (Ripete)
-                    Un canto vien dal ciel...
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=3" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 6. GIOIA AL MONDO -->
-            <div class="song-card" id="song6">
-                <h3 class="song-title">Gioia al Mondo</h3>
-                <div class="song-author">Joy to the World</div>
-                <div class="lyrics">
-                    Gioia al mondo! È nato il Re,
-                    il Signor è qui!
-                    <span class="chorus">Sia gloria in terra e in ciel,
-                        sia gloria in terra e in ciel,
-                        sia gloria, sia gloria in terra e in ciel!</span>
-
-                    Gioia al mondo! Il Salvador,
-                    regna sul cuor!
-                    <span class="chorus">S'innalzi un canto a Lui,
-                        s'innalzi un canto a Lui,
-                        s'innalzi, s'innalzi un canto a Lui!</span>
-
-                    Egli regna con verità,
-                    e con grazia e amor!
-                    <span class="chorus">Sia gloria in terra e in ciel,
-                        sia gloria in terra e in ciel,
-                        sia gloria, sia gloria in terra e in ciel!</span>
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=18" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 7. IL PRIMO NATALE -->
-            <div class="song-card" id="song7">
-                <h3 class="song-title">Il Primo Natale</h3>
-                <div class="song-author">The First Nowell</div>
-                <div class="lyrics">
-                    Un angelo apparve a dei pastor,
-                    e la gran luce li illuminò;
-                    di greggi la guardia facevan allor
-                    in quella notte piena d'or.
-
-                    <span class="chorus">Noel, Noel, Noel, Noel!
-                        È nato il Re d'Israel!</span>
-
-                    Guardarono in alto nel cielo lontan,
-                    videro splendere un astro sovran;
-                    la stella diffonde la luce del ciel,
-                    nel mondo è nato l'Emmanuele.
-
-                    <span class="chorus">Noel, Noel, Noel, Noel!
-                        È nato il Re d'Israel!</span>
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=22" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 8. CHI È QUESTO BIMBO -->
-            <div class="song-card" id="song8">
-                <h3 class="song-title">Chi è questo Bimbo?</h3>
-                <div class="song-author">Greensleeves</div>
-                <div class="lyrics">
-                    Chi è questo Bimbo che riposa
-                    sulle ginocchia di Maria?
-                    Per Lui gli angeli cantano
-                    dolci inni e melodie.
-
-                    <span class="chorus">Egli è Cristo, il Signor,
-                        che i pastori vegliano.
-                        Venite, presto, ad adorar
-                        il Figlio di Maria.</span>
-
-                    Perché in un'umile stalla
-                    Il bambino riposa così?
-                    Perché i peccatori l'amor
-                    ricevan da Lui che è qui.
-
-                    <span class="chorus">Egli è Cristo, il Signor...</span>
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=20" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 9. DIN DON DAN -->
-            <div class="song-card" id="song9">
-                <h3 class="song-title">Din Don Dan</h3>
-                <div class="song-author">Jingle Bells</div>
-                <div class="lyrics">
-                    La notte di Natal è festa per noi,
-                    scendiamo giù nel pian
-                    sugli sci veloci andiam!
-
-                    La neve è bianca al sol, il cielo è tutto blu,
-                    c'è tanta gioia in ogni cuor
-                    la tristezza non c'è più!
-
-                    <span class="chorus">Din don dan, din don dan,
-                        din don dan din don!
-                        Suona allegro il campanil
-                        è Natale in ogni cuor! (Ehi!)
-
-                        Din don dan, din don dan,
-                        din don dan din don!
-                        Suona allegro il campanil
-                        è Natale in ogni cuor!</span>
-
-                    Scendiamo giù nel pian
-                    sugli sci veloci andiam,
-                    la neve è bianca al sol
-                    e il cielo è tutto blu!
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=8" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 10. METTI UN LUME -->
-            <div class="song-card" id="song10">
-                <h3 class="song-title">Metti un lume alla finestra</h3>
-                <div class="song-author">Deck the Halls</div>
-                <div class="lyrics">
-                    Metti un lume alla finestra,
-                    Fa la la la la, la la la la.
-                    Per la notte di Natale,
-                    Fa la la la la, la la la la.
-                    Già la neve scende giù,
-                    Fa la la, fa la la, la la la.
-                    È Natale, è nato Gesù!
-                    Fa la la la la, la la la la.
-
-                    Addobbiamo l'alberello,
-                    Fa la la la la, la la la la.
-                    Con le luci e col vischio,
-                    Fa la la la la, la la la la.
-                    Tutti insieme a festeggiar,
-                    Fa la la, fa la la, la la la.
-                    La gran festa del Natal!
-                    Fa la la la la, la la la la.
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=25" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 11. FELIZ NAVIDAD -->
-            <div class="song-card" id="song11">
-                <h3 class="song-title">Feliz Navidad</h3>
-                <div class="song-author">José Feliciano</div>
-                <div class="lyrics">
-                    Feliz Navidad,
-                    Feliz Navidad,
-                    Feliz Navidad,
-                    prospero año y felicidad. (2 v.)
-
-                    I wanna wish you a Merry Christmas,
-                    I wanna wish you a Merry Christmas,
-                    I wanna wish you a Merry Christmas,
-                    from the bottom of my heart. (2 v.)
-
-                    (Ripete dall'inizio)
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=17" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 12. WE WISH YOU -->
-            <div class="song-card" id="song12">
-                <h3 class="song-title">We Wish You a Merry Christmas</h3>
-                <div class="song-author">Tradizionale Inglese</div>
-                <div class="lyrics">
-                    We wish you a Merry Christmas,
-                    We wish you a Merry Christmas,
-                    We wish you a Merry Christmas,
-                    And a Happy New Year!
-
-                    Good tidings we bring
-                    To you and your kin;
-                    Good tidings for Christmas
-                    And a Happy New Year!
-
-                    (Ripete)
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=10" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 13. NINNA NANNA -->
-            <div class="song-card" id="song13">
-                <h3 class="song-title">Ninna Nanna a Gesù Bambino</h3>
-                <div class="song-author">Figli del Divino Amore (Medjugorje)</div>
-                <div class="lyrics">
-                    Caro Bambin Gesù la ninna nanna
-                    risuona dolce per te nella capanna,
-                    la ninna nanna che sa cantar la tua mamma,
-                    canta con gli angeli in ciel osanna osanna,
-                    la ninna nanna che sa cantar la tua mamma,
-                    canta con gli angeli in ciel osanna osanna.
-
-                    Guardando il viso sì dolce e tanto sereno
-                    la mamma con grande amor ti stringe al seno,
-                    e nel suo cuore risuona come una voce
-                    quel bimbo grande sarà ma sulla croce,
-                    e nel suo cuore risuona come una voce
-                    quel bimbo grande sarà ma sulla croce.
-
-                    In terra e in cielo per te tutto sembra cantare,
-                    son ninna nanna d'amor per ringraziare
-                    la ninna nanna che sa cantar la tua mamma,
-                    canta con gli angeli in cor osanna osanna,
-                    la ninna nanna che sa cantar la tua mamma,
-                    canta con gli angeli in cor osanna osanna.
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=24" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 14. OH HAPPY DAY -->
-            <div class="song-card" id="song14">
-                <h3 class="song-title">Oh Happy Day</h3>
-                <div class="song-author">Edwin Hawkins Singers</div>
-                <div class="lyrics">
-                    Oh happy day (Oh happy day)
-                    Oh happy day (Oh happy day)
-                    When Jesus washed (When Jesus washed)
-                    When Jesus washed (When Jesus washed)
-                    When Jesus washed (When Jesus washed)
-                    He washed my sins away (Oh happy day)
-                    Oh happy day (Oh happy day)
-
-                    (Soloist)
-                    He taught me how to watch, fight and pray,
-                    fight and pray!
-                    And live rejoicing every day,
-                    every day!
-
-                    Oh happy day (Oh happy day)
-                    Oh happy day (Oh happy day)
-                    When Jesus washed (When Jesus washed)
-                    When Jesus washed (When Jesus washed)
-                    When Jesus washed (When Jesus washed)
-                    He washed my sins away (Oh happy day)
-                    Oh happy day (Oh happy day)
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=12" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 15. BLUE CHRISTMAS -->
-            <div class="song-card" id="song15">
-                <h3 class="song-title">Blue Christmas</h3>
-                <div class="song-author">Hayes & Johnson</div>
-                <div class="lyrics">
-                    I'll have a Blue Christmas without you
-                    I'll be so blue just thinking 'bout you.
-                    Decorations of red on a green Christmas tree
-                    won't mean a thing if you're not here with me.
-
-                    I'll have a Blue Christmas that's certain
-                    And when that blue heartache starts hurtin'
-                    You'll be doin' all right with your Christmas of white
-                    But I'll have a blue, blue Christmas.
-
-                    (Repeat)
-                    You'll be doin' all right with your Christmas of white
-                    But I'll have a blue, blue Christmas.
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=23" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-            <!-- 16. SE FOSSI STATO IN BETLEM -->
-            <div class="song-card" id="song16">
-                <h3 class="song-title">Se fossi stato in Betlem</h3>
-                <div class="song-author">Tradizionale</div>
-                <div class="lyrics">
-                    Se fossi stato in Betlem la notte di Gesù
-                    e avessi udito gli angeli in ciel
-                    cantare la pace lassù
-                    e avessi visto la cometa splendida nel ciel
-                    l'avrei seguita per trovar il piccolo Gesù
-
-                    Se fossi stato in Betlem la notte di Gesù
-                    e avessi visto gioia ed amor negli occhi dei pastor
-                    e tutti quanti gli uomini trovare il nuovo Re
-                    inginocchiati a pregar il piccolo Gesù.
-                </div>
-                <div class="card-footer">
-                    <a href="Spartiti Canti di Natale.pdf#page=26" class="view-score-btn" target="_blank">Vedi Spartito
-                        🎼</a>
-                    <a href="#top" class="back-to-index-btn">Torna all'indice ⬆</a>
-                </div>
-            </div>
-
-        </div> <!-- Fine Lyrics Section -->
-
-        <footer>
-            <p>Fatto con ❤️ per un Natale Speciale</p>
-        </footer>
-
+<aside id="elenco">
+  <header class="elenco-testa">
+    <div class="elenco-titolo">
+      <h1><a href="#" id="torna-copertina" title="Torna alla copertina">Canti di Natale</a><small>Il libretto per cantare insieme</small></h1>
+      <button id="nuovo-canto" class="solo-online" title="Aggiungi un canto (serve la password)">+ Canto</button>
     </div>
+    <div class="schede" role="group" aria-label="Elenco">
+      <button id="scheda-canti" aria-pressed="true">Canti</button>
+      <button id="scheda-scalette" aria-pressed="false">Scalette</button>
+    </div>
+    <div id="testa-canti">
+    <input id="cerca" type="search" placeholder="Cerca titolo o parole…" autocomplete="off" aria-label="Cerca un canto">
+    <details id="pannello-filtri" class="pannello-filtri">
+      <summary>Filtri <span id="filtri-attivi"></span></summary>
+      <p class="filtri-aiuto">Nella stessa categoria basta uno dei tag scelti; tra categorie diverse servono tutti.
+        Il numero indica quanti canti trovi scegliendo quel tag.</p>
+      <div id="filtri" aria-label="Filtra per tag"></div>
+    </details>
+    <button id="azzera-filtri" class="azzera-filtri" hidden>× Togli i filtri</button>
+    <div id="tag-suggeriti" class="tag-suggeriti"></div>
+    <div class="riga-conteggio"><p id="conteggio"></p>
+      <button id="seleziona" class="pdf-elenco" title="Scegli più canti da aggiungere a una scaletta">☑ Seleziona</button>
+      <button id="pdf-elenco" class="pdf-elenco">📄 PDF</button></div>
+    <div id="barra-selezione" class="barra-selezione" hidden>
+      <span id="conta-selezione"></span>
+      <button id="aggiungi-selezione" class="primario">+ Scaletta</button>
+      <button id="fine-selezione">Annulla</button>
+    </div>
+    </div>
+  </header>
+  <ul id="risultati"></ul>
+  <section id="scalette" class="scalette" hidden></section>
+  <button id="esporta-tag" class="esporta" hidden title="Scarica tag.json con i tag cambiati nell’app">Esporta i tag modificati</button>
+</aside>
 
-    <!-- Bottone Torna Su -->
-    <a href="#top" class="fab" title="Torna all'indice">⬆</a>
+<main id="canto">
+  <div id="vuoto" class="copertina">
+    <div class="copertina-pagina">
+      <h2>Canti di Natale</h2>
+      <p class="citazione">Il libretto per cantare insieme</p>
+      <svg viewBox="0 0 480 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Albero di Natale con stella e note musicali">
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173b2a"/><stop offset="1" stop-color="#0f2a1e"/></linearGradient>
+  </defs>
+  <rect width="480" height="400" rx="6" fill="url(#cielo)"/>
+  <g fill="#fff" opacity=".55">
+    <circle cx="60" cy="60" r="2"/><circle cx="410" cy="48" r="1.6"/><circle cx="380" cy="130" r="1.4"/>
+    <circle cx="100" cy="150" r="1.4"/><circle cx="430" cy="250" r="1.8"/><circle cx="40" cy="270" r="1.6"/>
+    <circle cx="150" cy="40" r="1.2"/><circle cx="330" cy="70" r="1.2"/>
+  </g>
+  <g fill="#2e7d4f">
+    <path d="M240 70 L300 160 L180 160 Z"/>
+    <path d="M240 115 L325 230 L155 230 Z"/>
+    <path d="M240 170 L355 310 L125 310 Z"/>
+  </g>
+  <g fill="#3f9963" opacity=".55">
+    <path d="M240 70 L300 160 L240 160 Z"/><path d="M240 115 L325 230 L240 230 Z"/><path d="M240 170 L355 310 L240 310 Z"/>
+  </g>
+  <rect x="226" y="310" width="28" height="34" fill="#6d4c33"/>
+  <path d="M240 34 l9 19 21 3 -15 14 4 21 -19 -10 -19 10 4 -21 -15 -14 21 -3 z" fill="#f4c542"/>
+  <g fill="#c62828"><circle cx="215" cy="150" r="7"/><circle cx="270" cy="205" r="7"/><circle cx="195" cy="275" r="8"/><circle cx="300" cy="285" r="8"/></g>
+  <g fill="#f4c542"><circle cx="258" cy="140" r="5"/><circle cx="205" cy="215" r="5"/><circle cx="245" cy="262" r="6"/></g>
+  <g fill="#f4e9d0" opacity=".9">
+    <path d="M78 205 v-48 l22 -6 v44" stroke="#f4e9d0" stroke-width="3" fill="none"/>
+    <ellipse cx="72" cy="206" rx="9" ry="7"/><ellipse cx="94" cy="196" rx="9" ry="7"/>
+    <path d="M392 200 v-46" stroke="#f4e9d0" stroke-width="3"/><path d="M392 154 q16 6 12 22" stroke="#f4e9d0" stroke-width="3" fill="none"/>
+    <ellipse cx="386" cy="201" rx="9" ry="7"/>
+  </g>
+  <rect x="0" y="352" width="480" height="48" fill="#f4f1ea" opacity=".92"/>
+  <path d="M0 352 q60 -14 120 0 t120 0 t120 0 t120 0 v8 H0z" fill="#f4f1ea" opacity=".92"/>
+</svg>
 
-    <!-- Script Neve -->
-    <script>
-        function createSnowflake() {
-            const snowflake = document.createElement('div');
-            snowflake.classList.add('snowflake');
+      <p class="copertina-aiuto">Testi con accordi per chitarra, nelle stesse tonalità degli spartiti per pianoforte.
+        Con <b>−</b> e <b>+</b> cambi tonalità, con <b>Do / C</b> la notazione; 🎼 apre lo spartito.</p>
+      <p class="copertina-aiuto solo-desktop">Scegli un canto dall’elenco oppure cerca per titolo o per parole del testo.</p>
+      <button id="entra" class="primario solo-mobile">Apri i canti</button>
+    </div>
+  </div>
+  <article id="foglio" hidden>
+    <!-- una sola riga: i comandi che non ci stanno passano nel menu ⋯ (vedi sistemaBarra in app.js) -->
+    <nav class="barra">
+      <button id="indietro" class="solo-mobile" title="Torna all’elenco" aria-label="Torna all’elenco">‹ <span class="etichetta">Elenco</span></button>
+      <button id="nascondi-elenco" class="solo-desktop" aria-pressed="false"></button>
+      <div id="naviga-scaletta" class="naviga-scaletta" hidden>
+        <button id="prec-scaletta" title="Canto precedente della scaletta (freccia ←)" aria-label="Canto precedente">‹</button>
+        <span id="pos-scaletta"></span>
+        <button id="succ-scaletta" title="Canto successivo della scaletta (freccia →)" aria-label="Canto successivo">›</button>
+        <button id="esci-scaletta" class="esci" title="Esci dalla scaletta" aria-label="Esci dalla scaletta">×</button>
+      </div>
+      <div id="gruppo-trasposizione" class="gruppo" role="group" aria-label="Trasposizione">
+        <button id="giu" title="Abbassa di un semitono (tasto −)">−</button>
+        <span id="tonalita" class="tonalita"></span>
+        <button id="su" title="Alza di un semitono (tasto +)">+</button>
+      </div>
+      <button id="azzera" title="Tonalità originale">↺</button>
+      <div id="gruppo-ritmo" class="gruppo gruppo-ritmo" role="group" aria-label="Ritmo e metronomo">
+        <button id="ritmo" title="Imposta il ritmo, a mano o battendo il tempo">♩</button>
+        <button id="metronomo" aria-pressed="false" title="Metronomo">▶</button>
+        <button id="ticchettio" aria-pressed="false" title="Suono del metronomo">🔇</button>
+      </div>
+      <div id="gruppo-dimensione" class="gruppo" role="group" aria-label="Dimensione testo">
+        <button id="piccolo" title="Testo più piccolo">A−</button>
+        <button id="grande" title="Testo più grande">A+</button>
+      </div>
+      <button id="accordi" aria-pressed="true" title="Mostra o nascondi gli accordi">Accordi</button>
+      <button id="notazione" title="Notazione italiana o internazionale">Do / C</button>
+      <button id="modifica-canto" class="solo-online" title="Modifica il canto (serve la password)">✎ Modifica</button>
+      <button id="guida-tastiera" title="Guida rapida della tastiera Yamaha P-225">🎹 Tastiera</button>
+      <button id="in-scaletta" title="Aggiungi questo canto a una scaletta">+ Scaletta</button>
+      <select id="tema" title="Colori" aria-label="Colori">
+        <option value="">Colori automatici</option>
+        <option value="light">Carta</option>
+        <option value="classic">Classico</option>
+        <option value="dark">Scuro</option>
+      </select>
+      <button id="altri" aria-expanded="false" aria-controls="altri-comandi" title="Altri comandi" aria-label="Altri comandi" hidden>⋯</button>
+      <div id="altri-comandi" class="altri-comandi"></div>
+    </nav>
+    <section id="pannello-modifica" class="pannello-modifica" hidden>
+      <p class="pm-aiuto"><b>Modifica del canto.</b> Accordi tra quadre subito prima della sillaba (<code>[La]Santo</code>);
+        ritornello tra <code>{start_of_chorus}</code> e <code>{end_of_chorus}</code>. L’anteprima è qui sotto.</p>
+      <div id="pm-melodia"></div>
+      <div id="pm-tempo"></div>
+      <p class="pm-aiuto-note">
+        <b>Note</b>: <code>do re mi fa sol la si</code>, con <code>#</code> o <code>b</code> ·
+        <b>durata</b> dopo la nota: <code>1</code> semibreve, <code>2</code> minima, <code>4</code> semiminima,
+        <code>8</code> croma, <code>16</code> semicroma, <code>sol4.</code> puntata; senza numero vale la precedente ·
+        <b>pausa</b>: <code>p4</code> · <b>ottava sopra</b>: <code>re'</code> · <b>ottava sotto</b>: <code>la,</code>
+        (anche <code>re'4</code>, <code>la,2</code>) · <b>battuta</b>: <code>|</code> ·
+        <b>accordo</b> sopra il rigo: tra quadre attaccato alla nota, <code>[La-]do8</code> ·
+        <b>terzina</b>: tra tonde, <code>(mi8 re do)</code> ·
+        <b>legatura</b>: <code>-</code> dopo la nota, <code>fa#2- | fa#4</code> ·
+        <b>testo</b> sotto le note: riga <code>testo: A-gnel-lo di Dio</code>
+      </p>
+      <div class="pm-tonalita" role="group" aria-label="Tonalità per tutti">
+        <span>Tonalità per tutti</span>
+        <button id="pm-ton-giu" type="button" title="Abbassa di un semitono">−</button>
+        <b id="pm-ton"></b>
+        <button id="pm-ton-su" type="button" title="Alza di un semitono">+</button>
+        <button id="pm-ton-orig" type="button" title="Torna alla tonalità che il canto aveva quando hai aperto la modifica">Com’era</button>
+        <button id="pm-ton-attuale" type="button" hidden></button>
+      </div>
+      <textarea id="pm-testo" spellcheck="false" autocapitalize="off" aria-label="Testo del canto"></textarea>
+      <details class="pm-sezione" open>
+        <summary>Tag <span id="pm-tag-scelti"></span></summary>
+        <p class="pm-aiuto">Tocca un tag per aggiungerlo o toglierlo: si aggiorna da solo la riga <code>{tags: …}</code>.</p>
+        <div id="pm-tag"></div>
+      </details>
+      <details class="pm-sezione">
+        <summary>Guida al formato</summary>
+        <div class="pm-guida">
+          <p><b>Intestazione</b>: <code>{title: …}</code> titolo, <code>{subtitle: …}</code>, <code>{artist: …}</code> autore,
+            <code>{key: Re}</code> tonalità, <code>{youtube: link}</code>, <code>{tempo: 4/4}</code> la misura, <code>{ritmo: 80}</code> i battiti al minuto. Se cambi <code>{key}</code> (o usi «Tonalità per tutti») si traspongono da soli accordi e melodia.
+            Tonalità, tempo e ritmo si scrivono solo qui e valgono per tutto: accordi, armatura del pentagramma e metronomo.</p>
+          <p><b>Accordi</b>: tra quadre subito prima della sillaba, in notazione italiana: <code>[Re]Santo, [Si-]san[Sol]to</code>
+            (<code>Si-</code> minore, <code>Sib7+</code>, <code>La4</code>, <code>La/Do#</code>).</p>
+          <p><b>Parti</b>: strofa tra <code>{start_of_verse}</code> e <code>{end_of_verse}</code>; ritornello tra
+            <code>{start_of_chorus}</code> e <code>{end_of_chorus}</code>; <code>{chorus}</code> lo richiama.
+            Accordi da soli: <code>{intro: Re La}</code>, <code>{musica: …}</code>, <code>{finale: …}</code>.
+            Indicazioni: <code>{comment: Donne}</code>.</p>
+          <p><b>Melodia</b>:</p>
+          <pre>{start_of_melodia}
+note: [Re]la4 re8 re re4 | [Sol]p4 fa#2. |
+testo: A-gnel-lo di Dio
+{end_of_melodia}</pre>
+          <p>Durata dopo la nota: <code>1</code> semibreve, <code>2</code> minima, <code>4</code> semiminima,
+            <code>8</code> croma, <code>16</code> semicroma, punto per la puntata (<code>sol4.</code>); senza numero vale la
+            precedente. Pausa: <code>p4</code>. Ottava: <code>'</code> sopra, <code>,</code> sotto (<code>sib,2</code>).
+            Battuta: <code>|</code>. Accordi sopra il pentagramma: tra quadre, attaccati alla nota o alla pausa
+            su cui cadono (<code>[Re]la4</code>, <code>[Sol]p4</code>); si traspongono e cambiano notazione (Do / C) con il resto del canto.
+            Terzina: le note tra tonde, <code>(mi8 re do)</code> o <code>(sol4 sol8)</code>: valgono i 2/3 della loro durata.
+            Legatura di valore: un <code>-</code> attaccato in fondo alla nota la lega alla successiva, anche oltre la battuta (<code>fa#2- | fa#4</code>);
+            nella riga <code>testo:</code> la nota legata prende <code>_</code>.
+            L’armatura di chiave è quella della tonalità del canto (<code>{key}</code>);
+            <b>tempo</b> (la misura, 4/4, 3/4…) e <b>ritmo</b> (i battiti al minuto) si scelgono anche dai due comandi sotto il pentagramma, in cima all’editor.</p>
+        </div>
+      </details>
+      <div class="editor-comandi">
+        <button id="pm-salva" class="primario">Salva online</button>
+        <button id="pm-annulla">Annulla</button>
+        <button id="pm-elimina" class="pericolo">Elimina canto</button>
+        <button id="pm-password" type="button" title="Cambia la password per le modifiche">🔑 Cambia password</button>
+      </div>
+    </section>
+    <header class="intestazione">
+      <h2 id="titolo"></h2>
+      <p id="sottotitolo"></p>
+      <p class="info">
+        <span id="autore"></span>
+        <span id="tempo-canto"></span>
+        <a id="youtube" target="_blank" rel="noopener" hidden>▶ Ascolta su YouTube</a>
+        <a id="spartito" target="_blank" rel="noopener" hidden>🎼 Spartito per pianoforte</a>
+      </p>
+      <div id="tag-canto" class="tag-canto"></div>
+    </header>
+    <div id="corpo"></div>
+    <div id="scorri" class="scorri" role="group" aria-label="Scorrimento automatico">
+      <button id="scorri-lento" title="Più lento" aria-label="Più lento">−</button>
+      <button id="scorri-via">▶</button>
+      <span id="scorri-vel" title="Velocità di scorrimento"></span>
+      <button id="scorri-veloce" title="Più veloce" aria-label="Più veloce">+</button>
+    </div>
+  </article>
+</main>
 
-            // Random position and size
-            snowflake.style.left = Math.random() * 100 + 'vw';
-            snowflake.style.animationDuration = Math.random() * 3 + 2 + 's';
-            snowflake.style.opacity = Math.random();
-            snowflake.style.width = snowflake.style.height = Math.random() * 5 + 5 + 'px';
+<section id="blocco" class="blocco-chiave" hidden>
+  <div class="copertina-pagina">
+    <h1>Canti di Natale</h1>
+    <p class="citazione">Il libretto per cantare insieme</p>
+    <p id="blocco-msg"></p>
+    <form id="blocco-form">
+      <input id="blocco-input" placeholder="Incolla qui il link o la chiave" autocapitalize="off" autocomplete="off" spellcheck="false">
+      <button>Apri</button>
+    </form>
+  </div>
+</section>
+<div id="battito" class="battito" aria-hidden="true"></div>
+<dialog id="finestra"></dialog>
+<div id="avviso" class="avviso" role="status" hidden></div>
 
-            document.getElementById('snow-container').appendChild(snowflake);
-
-            // Remove after animation
-            setTimeout(() => {
-                snowflake.remove();
-            }, 5000);
-        }
-
-        // Create a snowflake every 200ms
-        setInterval(createSnowflake, 200);
-
-        // Service Worker Registration
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./service-worker.js')
-                    .then((registration) => {
-                        console.log('Service Worker registered with scope:', registration.scope);
-                    })
-                    .catch((error) => {
-                        console.log('Service Worker registration failed:', error);
-                    });
-            });
-        }
-
-        // Night Mode Logic
-        const toggleBtn = document.getElementById('theme-toggle');
-        const root = document.documentElement;
-
-        // Load saved theme
-        const savedTheme = localStorage.getItem('theme');
-        if (savedTheme === 'dark') {
-            root.setAttribute('data-theme', 'dark');
-            toggleBtn.textContent = '☀️';
-        }
-
-        toggleBtn.addEventListener('click', () => {
-            const currentTheme = root.getAttribute('data-theme');
-            if (currentTheme === 'dark') {
-                root.setAttribute('data-theme', 'light');
-                localStorage.setItem('theme', 'light');
-                toggleBtn.textContent = '🌙';
-            } else {
-                root.setAttribute('data-theme', 'dark');
-                localStorage.setItem('theme', 'dark');
-                toggleBtn.textContent = '☀️';
-            }
-        });
-    </script>
+<script src="https://cdn.jsdelivr.net/npm/abcjs@6.4.4/dist/abcjs-basic-min.js"></script>
+<script src="canti.js"></script>
+<script src="app.js"></script>
+<script src="tastiera.js"></script>
+<script src="pdf.js"></script>
 </body>
-
 </html>

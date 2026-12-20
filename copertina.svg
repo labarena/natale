@@ -1,0 +1,31 @@
+<svg viewBox="0 0 480 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Albero di Natale con stella e note musicali">
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173b2a"/><stop offset="1" stop-color="#0f2a1e"/></linearGradient>
+  </defs>
+  <rect width="480" height="400" rx="6" fill="url(#cielo)"/>
+  <g fill="#fff" opacity=".55">
+    <circle cx="60" cy="60" r="2"/><circle cx="410" cy="48" r="1.6"/><circle cx="380" cy="130" r="1.4"/>
+    <circle cx="100" cy="150" r="1.4"/><circle cx="430" cy="250" r="1.8"/><circle cx="40" cy="270" r="1.6"/>
+    <circle cx="150" cy="40" r="1.2"/><circle cx="330" cy="70" r="1.2"/>
+  </g>
+  <g fill="#2e7d4f">
+    <path d="M240 70 L300 160 L180 160 Z"/>
+    <path d="M240 115 L325 230 L155 230 Z"/>
+    <path d="M240 170 L355 310 L125 310 Z"/>
+  </g>
+  <g fill="#3f9963" opacity=".55">
+    <path d="M240 70 L300 160 L240 160 Z"/><path d="M240 115 L325 230 L240 230 Z"/><path d="M240 170 L355 310 L240 310 Z"/>
+  </g>
+  <rect x="226" y="310" width="28" height="34" fill="#6d4c33"/>
+  <path d="M240 34 l9 19 21 3 -15 14 4 21 -19 -10 -19 10 4 -21 -15 -14 21 -3 z" fill="#f4c542"/>
+  <g fill="#c62828"><circle cx="215" cy="150" r="7"/><circle cx="270" cy="205" r="7"/><circle cx="195" cy="275" r="8"/><circle cx="300" cy="285" r="8"/></g>
+  <g fill="#f4c542"><circle cx="258" cy="140" r="5"/><circle cx="205" cy="215" r="5"/><circle cx="245" cy="262" r="6"/></g>
+  <g fill="#f4e9d0" opacity=".9">
+    <path d="M78 205 v-48 l22 -6 v44" stroke="#f4e9d0" stroke-width="3" fill="none"/>
+    <ellipse cx="72" cy="206" rx="9" ry="7"/><ellipse cx="94" cy="196" rx="9" ry="7"/>
+    <path d="M392 200 v-46" stroke="#f4e9d0" stroke-width="3"/><path d="M392 154 q16 6 12 22" stroke="#f4e9d0" stroke-width="3" fill="none"/>
+    <ellipse cx="386" cy="201" rx="9" ry="7"/>
+  </g>
+  <rect x="0" y="352" width="480" height="48" fill="#f4f1ea" opacity=".92"/>
+  <path d="M0 352 q60 -14 120 0 t120 0 t120 0 t120 0 v8 H0z" fill="#f4f1ea" opacity=".92"/>
+</svg>
