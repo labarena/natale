@@ -7,42 +7,45 @@
 {spartito: 14}
 {tags: Italiano, Inglese, Tradizionale, Festoso}
 
+{intro: Sol- Do Fa Do7 Fa}
+
 {start_of_melodia}
-note: [Fa]fa4 | fa2 [Do]do4 [Fa]fa4 | [Do]sol2 do,2 | [Fa]la'4 [Do]sol4 [Fa]la4 [Sib]sib4 | [Fa]la2 [Do]sol4 fa4 |
+note: [Do7]fa4 | [Fa]fa2 do4 fa4 | [Do]sol2 do,2 | [Fa]la'4 [Do]sol4 [Fa]la4 [Sib]sib4 | [Fa]la2 [Do]sol4 fa4 |
 testo: Ve-ni-te, fe-de-li, l'an-ge-lo ci~in-vi-ta,
 {end_of_melodia}
 
 {start_of_verse}
-[Fa]Venite, fe[Do]deli, [Fa]l'angelo [Sib]ci in[Fa]vi[Do]ta,
-[Re-]venite, ve[Do]nite [Sol7]a Be[Do]tlemme.
-[Fa]Nasce per [Sib]noi [Fa]Cristo [Re-]Salva[Sib]to[Do]re.
+[Do7]Ve[Fa]nite, fe[Do]deli, [Fa]l'an[Do]ge[Fa]lo [Sib]ci in[Fa]vi[Do]ta,
+[Re-]veni[Do]te, [Sol7]ve[Do]ni[Sol7]te [Do]a [Fa]Be[Do]tlem[Sol7]me[Do].
+[Fa]Na[Sol-]sce [Fa]per [Do7]noi [Fa]Cri[Do]sto [Fa]Sal[Re-]va[Sol7]to[Do]re.
 {end_of_verse}
 
 {start_of_chorus}
-[Fa]Venite, ado[Do]riamo,
-[Fa]venite, ado[Re-]ria[Do]mo,
-[Sib]venite, a[Sol-]doria[Do]mo il Si[Fa]gnore [Do]Ge[Fa]sù!
+[Fa]Veni[Do]te, [Fa]a[Do7]do[Fa]riamo,
+veni[Do]te, [Fa]a[Do7]do[Fa]ria[Do]mo,
+[Fa]ve[Sib]ni[Fa]te, [Do]a[Sol7]do[Do7]ria[Fa]mo il [Sib]Si[Fa]gno[Do7]re Ge[Fa]sù!
 {end_of_chorus}
 
 {start_of_verse}
-[Fa]La luce del [Do]mondo [Fa]brilla in [Sib]una [Fa]grot[Do]ta:
-[Re-]la fede ci [Do]guida [Sol7]a Be[Do]tlemme.
-[Fa]Nasce per [Sib]noi [Fa]Cristo [Re-]Salva[Sib]to[Do]re.
+[Do7]La [Fa]luce del [Do]mondo [Fa]bril[Do]la in [Fa]u[Sib]na [Fa]grot[Do]ta:
+[Re-]la fe[Do]de [Sol7]ci [Do]gui[Sol7]da [Do]a [Fa]Be[Do]tlem[Sol7]me[Do].
+[Fa]Na[Sol-]sce [Fa]per [Do7]noi [Fa]Cri[Do]sto [Fa]Sal[Re-]va[Sol7]to[Do]re.
 {end_of_verse}
 {chorus}
 
 {start_of_verse}
-[Fa]La notte ri[Do]splende, [Fa]tutto il [Sib]mondo at[Fa]ten[Do]de:
-[Re-]seguite i pa[Do]stori [Sol7]a Be[Do]tlemme.
-[Fa]Nasce per [Sib]noi [Fa]Cristo [Re-]Salva[Sib]to[Do]re.
+[Do7]La [Fa]notte ri[Do]splende, [Fa]tut[Do]to il [Fa]mon[Sib]do at[Fa]ten[Do]de:
+[Re-]segui[Do]te i [Sol7]pa[Do]sto[Sol7]ri [Do]a [Fa]Be[Do]tlem[Sol7]me[Do].
+[Fa]Na[Sol-]sce [Fa]per [Do7]noi [Fa]Cri[Do]sto [Fa]Sal[Re-]va[Sol7]to[Do]re.
 {end_of_verse}
 {chorus}
 
 {comment: In inglese}
 {start_of_verse}
-O [Fa]come, all ye [Do]faithful, [Fa]joyful and [Sib]tri[Fa]um[Do]phant,
-O [Re-]come ye, O [Do]come ye [Sol7]to Beth[Do]lehem;
-[Fa]come and be[Sib]hold [Fa]Him, [Re-]born the [Sib]King of [Do]angels:
-[Fa]O come, let us a[Do]dore Him, [Fa]O come, let us a[Re-]dore [Do]Him,
-[Sib]O come, let us a[Sol-]dore [Do]Him, [Fa]Christ [Do]the [Fa]Lord!
+[Do7]O [Fa]come, all ye [Do]faithful, [Fa]joy[Do]ful [Fa]and [Sib]tri[Fa]um[Do]phant,
+[Re-]O come [Do]ye, [Sol7]O [Do]come [Sol7]ye [Do]to [Fa]Beth[Do]le[Sol7]hem[Do].
+[Fa]Come [Sol-]and [Fa]be[Do7]hold [Fa]Him, [Do]born the [Fa]King [Re-]of [Sol7]an[Do]gels:
+[Fa]O come [Do]let [Fa]us [Do7]a[Fa]dore Him,
+O come [Do]let [Fa]us [Do7]a[Fa]dore [Do]Him,
+[Fa]O [Sib]come, [Fa]let [Do]us [Sol7]a[Do7]dore [Fa]Him, [Sib]Christ [Fa]the [Do7]Lord[Fa]!
 {end_of_verse}

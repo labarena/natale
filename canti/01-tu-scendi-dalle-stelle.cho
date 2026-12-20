@@ -6,31 +6,37 @@
 {spartito: 4}
 {tags: Italiano, Tradizionale, Dolce}
 
+{intro: Sol Re7 Sol Re7}
+
 {start_of_melodia}
 note: [Sol]re8 | re4 mi8 re4 do8 | do8 si2 la8 | si4 re8 fa#8 mi8 re8 | [Re7]do2. |
 testo: Tu scen-di dal-le stel-le o Re del Cie _ _ lo
 {end_of_melodia}
 
 {start_of_verse}
-Tu [Sol]scendi dalle stelle, o Re del [Re]Cielo,
-e [Re7]vieni in una grotta al freddo e al [Sol]gelo. (2 v.)
+Tu [Sol]scendi dalle stelle, o Re del Cie[Re7]lo,
+e vieni in una grotta al freddo e al ge[Sol]lo,
+e [Re7]vieni in una grotta al freddo e al ge[Sol]lo.
 {end_of_verse}
 
 {start_of_chorus}
-O Bam[La-]bino [Re7]mio Di[Sol]vino,
-io ti [La-]vedo [Re7]qui a tre[Sol]mar;
-o Dio be[Re]ato!
-Ah, [Re7]quanto ti costò l'avermi a[Sol]mato! (2 v.)
+[Sol]O Bam[Re7]bino mio Di[Sol]vino,
+io ti [Re7]vedo qui a tre[Sol]mar;
+o Dio be[Re7]ato!
+Ah, quanto ti costò l'avermi a[Sol]mato!
+Ah, [Re7]quanto ti costò l'avermi a[Sol]mato!
 {end_of_chorus}
 
 {start_of_verse}
-A [Sol]te che sei del mondo il Crea[Re]tore,
-man[Re7]cano panni e fuoco, o mio Si[Sol]gnore. (2 v.)
+A [Sol]te che sei del mondo il Crea[Re7]tore,
+mancano panni e fuoco, o mio Si[Sol]gnore,
+man[Re7]cano panni e fuoco, o mio Si[Sol]gnore.
 {end_of_verse}
 
 {start_of_verse}
-Caro e[La-]letto [Re7]pargo[Sol]letto,
-quanto [La-]questa [Re7]pover[Sol]tà
-più m'inna[Re]mora,
-giac[Re7]ché ti fece amor povero an[Sol]cora. (2 v.)
+[Sol]Caro e[Re7]letto pargo[Sol]letto,
+quanto [Re7]questa pover[Sol]tà
+più m'inna[Re7]mora,
+giacché ti fece amor povero an[Sol]cora,
+giac[Re7]ché ti fece amor povero an[Sol]cora.
 {end_of_verse}

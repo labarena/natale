@@ -8,35 +8,37 @@
 {spartito: 8}
 {tags: Italiano, Tradizionale, Festoso}
 
+{intro: Fa Re- Sol- Do7}
+
 {start_of_melodia}
-note: [Fa]la4 la la2 | la4 la la2 | la4 do4 fa,4. sol8 | la1 |
+note: [Fa]la4 la la2 | la4 la la2 | la4 [Sib]do4 fa,4. sol8 | [Fa]la1 |
 testo: Din don dan, din don dan, din don dan din don!
 {end_of_melodia}
 
 {start_of_verse}
-[Fa]La notte di Natal è [Sib]festa per noi,
-[Sol-]scendiamo giù nel [Do7]pian,
+[Fa]La notte di Natal è festa per [Sib]noi,
+scendiamo giù nel [Do7]pian,
 sugli sci veloci an[Fa]diam!
-[Fa]La neve è bianca al sol, il [Sib]cielo è tutto blu,
-c'è [Sol-]tanta gioia in ogni [Do7]cuor,
+[Fa]La neve è bianca al sol, il cielo è tutto [Sib]blu,
+c'è tanta gioia in [Do7]ogni cuor,
 la tristezza non c'è [Fa]più!
 {end_of_verse}
 
 {start_of_chorus}
 [Fa]Din don dan, din don dan,
-din don dan din [Fa7]don!
-[Sib]Suona allegro il [Fa]campanil,
-è [Sol7]Natale in ogni [Do7]cuor! (Ehi!)
+din [Sib]don dan din [Fa]don!
+[Sib]Suona allegro [Fa]il campanil,
+è Na[Do7]tale in ogni cuor! [Do5+](Ehi!)
 [Fa]Din don dan, din don dan,
-din don dan din [Fa7]don!
-[Sib]Suona allegro il [Fa]campanil,
+din [Sib]don dan din [Fa]don!
+[Sib]Suona allegro [Fa]il campanil,
 è [Do7]Natale in ogni [Fa]cuor!
 {end_of_chorus}
 
 {start_of_verse}
 [Fa]Scendiamo giù nel pian,
-su[Sib]gli sci veloci andiam,
-la [Sol-]neve è bianca al [Do7]sol
+sugli sci veloci an[Sib]diam,
+la neve è bianca al [Do7]sol
 e il cielo è tutto [Fa]blu!
 {end_of_verse}
 {chorus}

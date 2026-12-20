@@ -11,40 +11,40 @@
 {comment: Chitarra: capotasto al 1° tasto e accordi di Re (premi − una volta). Suona uguale al pianoforte.}
 
 {start_of_melodia}
-note: [Mib]sib4. lab8 sol4 fa4 | mib4 fa4 [Sib7]sol4 [Mib]mib4 | [Lab]fa8 sol8 lab8 fa8 [Mib]sol4. fa8 | [Sib7]mib4 re4 [Mib]mib2 |
+note: [Mib]sib4. [Sib/Re]lab8 [Mib]sol4 [Sib]fa4 | [Do-]mib4 [Sib]fa4 [Mib]sol4 mib4 | [Sib7]fa8 sol8 lab8 fa8 [Mib]sol4. [Fa-/Lab]fa8 | [Mib/Sib]mib4 [Sib]re4 [Mib]mib2 |
 testo: Met-ti~un lu-me~al-la fi-ne-stra, Fa la la la la, la la la la.
 {end_of_melodia}
 
 {start_of_verse}
-[Mib]Metti un lume alla fi[Sib7]ne[Mib]stra,
-[Lab]Fa la la la [Mib]la, [Sib7]la la la [Mib]la.
-[Mib]Per la notte di Na[Sib7]ta[Mib]le,
-[Lab]Fa la la la [Mib]la, [Sib7]la la la [Mib]la.
-[Sib7]Già la neve [Mib]scende [Sib]giù,
-[Mib]Fa la la, [Sol-]fa la la, [Do-]la [Fa7]la [Sib]la.
-[Mib]È Natale, è nato Ge[Sib7]sù! [Mib]
-[Lab]Fa la la la [Mib]la, [Sib7]la la la [Mib]la.
+[Mib]Met[Sib/Re]ti un [Mib]lu[Sib]me al[Do-]la [Sib]fi[Mib]nestra,
+[Sib7]Fa la la la [Mib]la, [Fa-/Lab]la [Mib/Sib]la [Sib]la [Mib]la.
+[Mib]Per [Sib/Re]la [Mib]not[Sib]te [Do-]di [Sib]Na[Mib]tale,
+[Sib7]Fa la la la [Mib]la, [Fa-/Lab]la [Mib/Sib]la [Sib]la [Mib]la.
+[Sib]Già [Mib/Sib]la [Sib7/Re]ne[Sib]ve [Mib]scende [Mib/Sol]giù[Sib],
+[Mib]Fa la [Sib/Re]la, [Mib]fa [Sib/Re]la [Do-]la, [Sib/Fa]la [Fa7]la [Sib]la.
+[Mib]È [Sib/Re]Na[Mib]ta[Sib]le, è [Do-]na[Sib]to [Mib]Gesù!
+[Lab]Fa la la la [Mib/Sol]la, [Fa-/Lab]la [Mib/Sib]la [Sib7]la [Mib]la.
 {end_of_verse}
 
 {start_of_verse}
-[Mib]Addobbiamo l'albe[Sib7]rel[Mib]lo,
-[Lab]Fa la la la [Mib]la, [Sib7]la la la [Mib]la.
-[Mib]Con le luci e col [Sib7]vi[Mib]schio,
-[Lab]Fa la la la [Mib]la, [Sib7]la la la [Mib]la.
-[Sib7]Tutti insieme a [Mib]festeg[Sib]giar,
-[Mib]Fa la la, [Sol-]fa la la, [Do-]la [Fa7]la [Sib]la.
-[Mib]La gran festa del Na[Sib7]tal! [Mib]
-[Lab]Fa la la la [Mib]la, [Sib7]la la la [Mib]la.
+[Mib]Ad[Sib/Re]dob[Mib]bia[Sib]mo l'al[Do-]be[Sib]rel[Mib]lo,
+[Sib7]Fa la la la [Mib]la, [Fa-/Lab]la [Mib/Sib]la [Sib]la [Mib]la.
+[Mib]Con [Sib/Re]le [Mib]lu[Sib]ci e [Do-]col [Sib]vi[Mib]schio,
+[Sib7]Fa la la la [Mib]la, [Fa-/Lab]la [Mib/Sib]la [Sib]la [Mib]la.
+[Sib]Tut[Mib/Sib]ti in[Sib7/Re]sie[Sib]me a [Mib]festeg[Mib/Sol]giar[Sib],
+[Mib]Fa la [Sib/Re]la, [Mib]fa [Sib/Re]la [Do-]la, [Sib/Fa]la [Fa7]la [Sib]la.
+[Mib]La [Sib/Re]gran [Mib]fe[Sib]sta [Do-]del [Sib]Na[Mib]tal!
+[Lab]Fa la la la [Mib/Sol]la, [Fa-/Lab]la [Mib/Sib]la [Sib7]la [Mib]la.
 {end_of_verse}
 
 {comment: In inglese}
 {start_of_verse}
-[Mib]Deck the hall with boughs of [Sib7]hol[Mib]ly,
-[Lab]Fa la la la [Mib]la, [Sib7]la la la [Mib]la.
-[Mib]'Tis the season to be [Sib7]jol[Mib]ly,
-[Lab]Fa la la la [Mib]la, [Sib7]la la la [Mib]la.
-[Sib7]Don we now our [Mib]gay ap[Sib]parel,
-[Mib]Fa la la, [Sol-]la la la, [Do-]la [Fa7]la [Sib]la.
-[Mib]Troll the ancient Yule-tide [Sib7]car[Mib]ol,
-[Lab]Fa la la la [Mib]la, [Sib7]la la la [Mib]la.
+[Mib]Deck [Sib/Re]the [Mib]hall [Sib]with [Do-]boughs [Sib]of [Mib]holly,
+[Sib7]Fa la la la [Mib]la, [Fa-/Lab]la [Mib/Sib]la [Sib]la [Mib]la.
+[Mib]'Tis [Sib/Re]the [Mib]sea[Sib]son [Do-]to [Sib]be [Mib]jolly,
+[Sib7]Fa la la la [Mib]la, [Fa-/Lab]la [Mib/Sib]la [Sib]la [Mib]la.
+[Sib]Don [Mib/Sib]we [Sib7/Re]now [Sib]our [Mib]gay ap[Mib/Sol]pa[Sib]rel,
+[Mib]Fa la [Sib/Re]la, [Mib]la [Sib/Re]la [Do-]la, [Sib/Fa]la [Fa7]la [Sib]la.
+[Mib]Troll [Sib/Re]the [Mib]an[Sib]cient [Do-]Yule[Sib]tide [Mib]carol,
+[Lab]Fa la la la [Mib/Sol]la, [Fa-/Lab]la [Mib/Sib]la [Sib7]la [Mib]la.
 {end_of_verse}
