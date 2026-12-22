@@ -43,7 +43,7 @@ window.CANTI = [
 {
 "file": "feliz-navidad",
 "cho": "canti/11-feliz-navidad.cho",
-"testo": "{title: Feliz Navidad}\n{artist: José Feliciano}\n{youtube: https://www.youtube.com/watch?v=jj-oTtHTwVY}\n{key: Sol}\n{tempo: 4/4}\n{ritmo: 120}\n{spartito: 17}\n{tags: Spagnolo, Inglese, Moderno, Festoso}\n\n{intro: La-7 Re7 Sol Do}\n\n{start_of_chorus}\n[Sol]Feliz Navi[La-7]dad,\n[Re7]Feliz Navi[Sol]dad,\nFeliz Navi[La-]dad,\npros[Sol/Re]pero año y [Re7]felici[Sol]dad. (2 v.)\n{end_of_chorus}\n\n{comment: Questa parte non è nello spartito}\n{start_of_verse}\nI wanna wish you a Merry [Do]Christmas,\nI wanna wish you a Merry [Re]Christmas,\nI wanna wish you a Merry [Si-]Christ[Mi-]mas,\nfrom the [Do]bottom of [Re]my [Sol]heart. (2 v.)\n{end_of_verse}\n\n{comment: Ripete dall'inizio}\n{chorus}\n"
+"testo": "{title: Feliz Navidad}\n{artist: José Feliciano}\n{youtube: https://www.youtube.com/watch?v=jj-oTtHTwVY}\n{key: La}\n{tempo: 4/4}\n{ritmo: 120}\n{spartito: 17}\n{tags: Spagnolo, Inglese, Moderno, Festoso}\n\n{comment: Lo spartito per pianoforte è in Sol: per suonarlo insieme, premi − due volte.}\n{intro: La Re Mi La Re Mi La}\n\n{start_of_chorus}\nFeliz Navi[Re]dad, [Mi]\nfeliz Navi[La]dad,\nfeliz Navi[Re]dad,\npróspero [Mi]año y felici[La]dad. (2 v.)\n{end_of_chorus}\n\n{start_of_verse}\nI wanna wish you a [Re]Merry Christmas, [Mi]\nI wanna wish you a [La]Merry Christmas, [Fa#-]\nI wanna wish you a [Re]Merry Christmas,\nfrom the [Mi]bottom of my [La]heart. (2 v.)\n{end_of_verse}\n\n{comment: Ripete dall'inizio}\n{chorus}\n"
 },
 {
 "file": "we-wish-you-a-merry-christmas",

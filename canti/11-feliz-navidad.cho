@@ -1,27 +1,27 @@
 {title: Feliz Navidad}
 {artist: José Feliciano}
 {youtube: https://www.youtube.com/watch?v=jj-oTtHTwVY}
-{key: Sol}
+{key: La}
 {tempo: 4/4}
 {ritmo: 120}
 {spartito: 17}
 {tags: Spagnolo, Inglese, Moderno, Festoso}
 
-{intro: La-7 Re7 Sol Do}
+{comment: Lo spartito per pianoforte è in Sol: per suonarlo insieme, premi − due volte.}
+{intro: La Re Mi La Re Mi La}
 
 {start_of_chorus}
-[Sol]Feliz Navi[La-7]dad,
-[Re7]Feliz Navi[Sol]dad,
-Feliz Navi[La-]dad,
-pros[Sol/Re]pero año y [Re7]felici[Sol]dad. (2 v.)
+Feliz Navi[Re]dad, [Mi]
+feliz Navi[La]dad,
+feliz Navi[Re]dad,
+próspero [Mi]año y felici[La]dad. (2 v.)
 {end_of_chorus}
 
-{comment: Questa parte non è nello spartito}
 {start_of_verse}
-I wanna wish you a Merry [Do]Christmas,
-I wanna wish you a Merry [Re]Christmas,
-I wanna wish you a Merry [Si-]Christ[Mi-]mas,
-from the [Do]bottom of [Re]my [Sol]heart. (2 v.)
+I wanna wish you a [Re]Merry Christmas, [Mi]
+I wanna wish you a [La]Merry Christmas, [Fa#-]
+I wanna wish you a [Re]Merry Christmas,
+from the [Mi]bottom of my [La]heart. (2 v.)
 {end_of_verse}
 
 {comment: Ripete dall'inizio}
