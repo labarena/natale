@@ -12,33 +12,55 @@
 
 {start_of_melodia}
 note: [Fa]la4 la la2 | la4 la la2 | la4 [Sib]do4 fa,4. sol8 | [Fa]la1 |
-testo: Din don dan, din don dan, din don dan din don!
+testo: Din don dan, din don dan, din don, din don dan,
 {end_of_melodia}
 
+{start_of_chorus}
+[Fa]Din don dan, din don dan,
+din [Sib]don, din don [Fa]dan,
+[Sib]Suona allegro [Fa]il campanil,
+è Na[Do7]tale in ogni cuore! [Do5+]
+[Fa]Din don dan, din don dan,
+che [Sib]felici[Fa]tà!
+[Sib]Oggi è nato [Fa]il buon Gesù
+tra la [Do7]neve che vien [Fa]giù.
+{end_of_chorus}
+
 {start_of_verse}
-[Fa]La notte di Natal è festa per [Sib]noi,
-scendiamo giù nel [Do7]pian,
-sugli sci veloci an[Fa]diam!
-[Fa]La neve è bianca al sol, il cielo è tutto [Sib]blu,
-c'è tanta gioia in [Do7]ogni cuor,
-la tristezza non c'è [Fa]più!
+La [Fa]renna al Polo Nord
+scampanellando [Sib]va,
+le strenne porte[Do7]rà
+a tutti i bimbi [Fa]buoni.
+E dalle Alpi al mar
+i bimbi di quag[Sib]giù
+aspettano quei [Do7]doni
+che regala il buon Ge[Fa]sù.
 {end_of_verse}
 
 {start_of_chorus}
 [Fa]Din don dan, din don dan,
-din [Sib]don dan din [Fa]don!
-[Sib]Suona allegro [Fa]il campanil,
-è Na[Do7]tale in ogni cuor! [Do5+](Ehi!)
+din [Sib]don, din don [Fa]dan,
+[Sib]Il Natale [Fa]cambierà,
+tutti [Do7]buoni renderà, [Do5+]eh!
 [Fa]Din don dan, din don dan,
-din [Sib]don dan din [Fa]don!
-[Sib]Suona allegro [Fa]il campanil,
-è [Do7]Natale in ogni [Fa]cuor!
+che [Sib]felici[Fa]tà!
+[Sib]Oggi è nato [Fa]il buon Gesù
+tra la [Do7]neve che vien [Fa]giù.
 {end_of_chorus}
 
+{start_of_chorus}
+[Fa]Din don dan, din don dan,
+din [Sib]don, din don [Fa]dan,
+[Sib]Il Natale [Fa]cambierà,
+tutti [Do7]buoni renderà, [Do5+]eh!
+[Fa]Din don dan, din don dan,
+che [Sib]felici[Fa]tà!
+[Sib]Oggi è nato [Fa]il buon Gesù
+tra la [Do7]neve che vien [Fa]giù.
+{end_of_chorus}
+
+{comment: Finale}
 {start_of_verse}
-[Fa]Scendiamo giù nel pian,
-sugli sci veloci an[Sib]diam,
-la neve è bianca al [Do7]sol
-e il cielo è tutto [Fa]blu!
+La [Do7]neve che vien [Fa]giù,
+che [Do7]felici[Fa]tà!
 {end_of_verse}
-{chorus}
