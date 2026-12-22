@@ -8,6 +8,11 @@
 {spartito: 26}
 {tags: Italiano, Moderno, Dolce}
 
+
+{start_of_melodia}
+note: do4 | fa4 la sol sib | la sol8 fa sol2
+{end_of_melodia}
+
 {comment: Accordi ricavati dall'accompagnamento per pianoforte dello spartito.}
 
 {start_of_verse}
