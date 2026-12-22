@@ -1,6 +1,6 @@
 {title: Chi è questo Bimbo?}
 {subtitle: What Child Is This (Greensleeves)}
-{artist: Tradizionale inglese}
+{artist: Tradizionale - testo italiano di S. Varnavà}
 {youtube: https://www.youtube.com/watch?v=k7bU_zLmYRA}
 {key: Re-}
 {tempo: 6/8}
@@ -8,40 +8,57 @@
 {tags: Italiano, Inglese, Tradizionale, Dolce}
 
 {start_of_melodia}
-note: re8 | [Re-]fa4 sol8 la8. sib16 la8 | [Do]sol4 mi8 do8. re16 mi8 | [Re-]fa4 re8 [Sib]re8. do#16 re8 | [La]mi4 do#8 la4 |
-testo: Chi è que-sto Bim-bo che ri-po-sa sul-le gi-noc-chia di Ma-ri-a?
+note: re8 | [Re-]fa4 sol8 la8. sib16 la8 | [Do]sol4 mi8 do8. re16 mi8 | [Re-]fa4 re8 [Sib]re8. do#16 re8 | [La]mi4. la4 |
+testo: Chi è quel bim-bo che se ne sta dol-ce-men-te~in grem-bo~al-la ma-dre?
 {end_of_melodia}
 
 {start_of_verse}
-Chi [Re-]è questo Bimbo [Do]che riposa
-[Re-]sulle gi[Sib]nocchia di [La]Maria?
-Per [Re-]Lui [Do]gli [Fa]angeli [Do]cantano
-[Re-]dolci inni e [La7]melo[Re-]die.
+Chi [Re-]è quel bimbo che [Do]se ne sta
+dolce[Re-]mente in [Sib]grembo alla [La]madre?
+Chi [Re-]è [Do]quel [Fa]bimbo che [Do]gli Angeli
+ado[Re-]ranti con[La7]templan fe[Re-]lici?
 {end_of_verse}
 
 {start_of_chorus}
-[Fa]Egli è [Do]Cristo, il [Re-]Signor,
-che i pa[Sib]stori ve[La]gliano.
-[Fa]Venite, presto, [Do]ad adorar
-il [Re-]Figlio [Sol-]di [La7]Ma[Re-]ria.
+[Fa]Quello è il [Do]Cristo che
+i pa[Re-]stori a[Sib]doran con [La]gli Angeli.
+[Fa]Su, presto ve[Do]nite qui
+a lo[Re-]dare [Sol-]il [La7]Figlio di [Re-]Dio.
 {end_of_chorus}
 
 {start_of_verse}
-Per[Re-]ché in un'umile [Do]stalla
-il [Re-]bambino ri[Sib]posa co[La]sì?
-Per[Re-]ché i [Do]pecca[Fa]tori l'a[Do]mor
-[Re-]ricevan da [La7]Lui che è [Re-]qui.
+Chi [Re-]è quel bimbo che, [Do]povero,
+è ada[Re-]giato [Sib]in un pre[La]sepe,
+un [Re-]mi[Do]te [Fa]bue e un [Do]asinel
+gli ri[Re-]scaldano [La7]l'aria col [Re-]fiato.
 {end_of_verse}
 {chorus}
 
 {comment: In inglese}
 {start_of_verse}
-What [Re-]Child is this, who, [Do]laid to rest,
+What [Re-]Child is this, Who, [Do]laid to rest,
 on [Re-]Mary's [Sib]lap is [La]sleeping?
-Whom [Re-]an[Do]gels [Fa]greet with an[Do]thems sweet,
-while [Re-]shepherds watch [La7]are keep[Re-]ing?
+Whom [Re-]an[Do]gels [Fa]greet with [Do]anthems sweet,
+while [Re-]shepherds [La7]watch are [Re-]keeping?
+{end_of_verse}
+
+{start_of_chorus}
 [Fa]This, this is [Do]Christ the King,
 whom [Re-]shepherds [Sib]guard and [La]angels sing;
 [Fa]haste, haste to [Do]bring Him laud,
-the [Re-]Babe, the [Sol-]Son [La7]of [Re-]Mary.
+the [Re-]Babe, [Sol-]the [La7]Son of [Re-]Mary!
+{end_of_chorus}
+
+{start_of_verse}
+Why [Re-]lies He in such [Do]mean estate,
+where [Re-]ox and [Sib]ass are [La]feeding?
+Good [Re-]Chris[Do]tian, [Fa]fear; for [Do]sinners here
+the [Re-]silent [La7]Word is [Re-]pleading:
 {end_of_verse}
+
+{start_of_chorus}
+[Fa]Nails, spear shall [Do]pierce Him thro',
+the [Re-]Cross be [Sib]borne for [La]me, for you;
+[Fa]hail, hail the [Do]Word made flesh,
+the [Re-]Babe, [Sol-]the [La7]Son of [Re-]Mary!
+{end_of_chorus}
