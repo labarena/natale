@@ -6,7 +6,7 @@
 {tempo: 4/4}
 {ritmo: 120}
 {spartito: 8}
-{tags: Italiano, Tradizionale, Festoso}
+{tags: Italiano, Inglese, Tradizionale, Festoso}
 
 {intro: Fa Re- Sol- Do7}
 
@@ -64,3 +64,48 @@ tra la [Do7]neve che vien [Fa]giù.
 La [Do7]neve che vien [Fa]giù,
 che [Do7]felici[Fa]tà!
 {end_of_verse}
+
+{comment: In inglese}
+{start_of_verse}
+[Fa]Dashing through the snow
+in a one-horse open [Sib]sleigh,
+o'er the fields we [Do7]go,
+laughing all the [Fa]way.
+Bells on bobtail ring,
+making spirits [Sib]bright;
+what fun it is to [Do7]ride and sing
+a sleighing song to[Fa]night!
+{end_of_verse}
+
+{start_of_chorus}
+[Fa]Jingle bells, jingle bells,
+jingle [Sib]all the [Fa]way!
+[Sib]Oh, what fun it [Fa]is to ride
+in a [Do7]one-horse open sleigh! [Do5+](Hey!)
+[Fa]Jingle bells, jingle bells,
+jingle [Sib]all the [Fa]way!
+[Sib]Oh, what fun it [Fa]is to ride
+in a [Do7]one-horse open [Fa]sleigh!
+{end_of_chorus}
+
+{start_of_verse}
+A [Fa]day or two ago
+I thought I'd take a [Sib]ride,
+and soon Miss Fanny [Do7]Bright
+was seated by my [Fa]side.
+The horse was lean and lank,
+misfortune seemed his [Sib]lot,
+he got into a [Do7]drifted bank
+and we, we got up[Fa]sot!
+{end_of_verse}
+
+{start_of_chorus}
+[Fa]Jingle bells, jingle bells,
+jingle [Sib]all the [Fa]way!
+[Sib]Oh, what fun it [Fa]is to ride
+in a [Do7]one-horse open sleigh! [Do5+](Hey!)
+[Fa]Jingle bells, jingle bells,
+jingle [Sib]all the [Fa]way!
+[Sib]Oh, what fun it [Fa]is to ride
+in a [Do7]one-horse open [Fa]sleigh!
+{end_of_chorus}
